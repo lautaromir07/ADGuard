@@ -38,6 +38,22 @@ nslookup ads.tracker.com 127.0.0.1
 
 Si el filtrado es exitoso, la respuesta debería ser `0.0.0.0` o la IP de bloqueo configurada.
 
+## 📸 Evidències del Funcionament
+
+A continuació se mostren les captures del panell d'administración que demostren que el sistema está correctament configurat i actiu:
+
+### 1. Panell de Control (Dashboard)
+![Dashboard](./img/dashboard.png)
+*Estat general del servidor i resum de consultes.*
+
+### 2. Llistes de Bloqueig (Filtres)
+![Filters](./img/filters.png)
+*Configuració de les llistes de bloqueig actives.*
+
+### 3. Configuració DNS
+![DNS Settings](./img/dns_settings.png)
+*Configuració dels servidors upstream.*
+
 ---
 **Pràctica realitzada per al curs 2025-2026**
 *Institut El Calamot · 0378 Tallafocs*
