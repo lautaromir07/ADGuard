@@ -1,0 +1,5 @@
+workdir/
+confdir/
+.antigravity/
+team_manager.py
+*.pdf
